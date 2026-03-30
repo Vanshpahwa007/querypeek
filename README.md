@@ -1,4 +1,6 @@
 # querypeek
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/1f40b9d3-cf54-48b2-b50a-ff349c7f7816" />
+
 
 > AI-powered PostgreSQL dashboard for data engineers and analysts.
 
